@@ -1,5 +1,3 @@
-# VQA Workflow Demo
-
 There is an integrated workflow opportunity that with the right setup, we can leverage to reduce the gap between design and development during define through deploy.
 
 The key touchpoints include:
